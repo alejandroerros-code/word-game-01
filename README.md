@@ -32,4 +32,5 @@ A small, complete word game that runs in desktop Chrome from static files, with 
 - `main.ts` — hands the game in: copies `game/` and `screenshots/` to `/output` and writes `dossier.json` with the vendored make.fun library.
 
 ## License
+
 MIT — see [LICENSE](LICENSE).
